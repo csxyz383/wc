@@ -1,0 +1,1939 @@
+{
+    "data": [
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-Canada-2017-04-11_56-0",
+            "path": "data_651.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=26",
+            "path": "data_652.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/John_Wiley_%26_Sons",
+            "path": "data_653.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/OWASP",
+            "path": "data_654.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://www.slideshare.net/denshe/intelligent-crawling-shestakovwiiat13",
+            "path": "data_655.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Template_talk:Internet_search",
+            "path": "data_656.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:EditPage/Template:Internet_search",
+            "path": "data_657.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Natural_language_search_engine",
+            "path": "data_658.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search_engine_marketing",
+            "path": "data_659.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Selection-based_search",
+            "path": "data_660.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_query",
+            "path": "data_661.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search/Retrieve_Web_Service",
+            "path": "data_662.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/PowerMapper",
+            "path": "data_663.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Help:Authority_control",
+            "path": "data_664.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Search_engine_software",
+            "path": "data_665.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Articles_with_permanently_dead_external_links",
+            "path": "data_666.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Use_dmy_dates_from_September_2020",
+            "path": "data_667.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License",
+            "path": "data_668.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Main_Page#bodyContent",
+            "path": "data_669.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Main+Page",
+            "path": "data_670.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Featured_articles_(linked_from_TFAfooter)",
+            "path": "data_671.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Mette_Frederiksen",
+            "path": "data_672.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
+            "path": "data_673.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/1625",
+            "path": "data_674.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Kathleen_Scott",
+            "path": "data_675.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Kaho_Naa..._Pyaar_Hai",
+            "path": "data_676.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Filmfare_Award_for_Best_Male_Debut",
+            "path": "data_677.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ckb.wikipedia.org/wiki/%D8%AF%DB%95%D8%B3%D8%AA%D9%BE%DB%8E%DA%A9",
+            "path": "data_678.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://jam.wikipedia.org/wiki/Mien_Piej",
+            "path": "data_679.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://lbe.wikipedia.org/wiki/%D0%90%D0%B3%D1%8C%D0%B0%D0%BC%D0%BC%D1%83%D1%80_%D0%BB%D0%B0%D0%B6%D0%B8%D0%BD",
+            "path": "data_680.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://mad.wikipedia.org/wiki/Tan%C3%A8yan",
+            "path": "data_681.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Contents#Religion_and_belief_systems",
+            "path": "data_682.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler",
+            "path": "data_683.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#bodyContent",
+            "path": "data_684.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Main_Page",
+            "path": "data_685.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Contents",
+            "path": "data_686.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+            "path": "data_687.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:Random",
+            "path": "data_688.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:About",
+            "path": "data_689.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Contact_us",
+            "path": "data_690.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Help:Contents",
+            "path": "data_691.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Help:Introduction",
+            "path": "data_692.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Community_portal",
+            "path": "data_693.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:RecentChanges",
+            "path": "data_694.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:File_upload_wizard",
+            "path": "data_695.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:SpecialPages",
+            "path": "data_696.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:Search",
+            "path": "data_697.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en",
+            "path": "data_698.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Web+crawler",
+            "path": "data_699.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Web+crawler",
+            "path": "data_700.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Nomenclature",
+            "path": "data_701.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Overview",
+            "path": "data_702.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Crawling_policy",
+            "path": "data_703.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Selection_policy",
+            "path": "data_704.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Restricting_followed_links",
+            "path": "data_705.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#URL_normalization",
+            "path": "data_706.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Path-ascending_crawling",
+            "path": "data_707.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Focused_crawling",
+            "path": "data_708.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Academic_focused_crawler",
+            "path": "data_709.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Semantic_focused_crawler",
+            "path": "data_710.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Re-visit_policy",
+            "path": "data_711.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Politeness_policy",
+            "path": "data_712.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Parallelization_policy",
+            "path": "data_713.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Architectures",
+            "path": "data_714.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Security",
+            "path": "data_715.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Crawler_identification",
+            "path": "data_716.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Crawling_the_deep_web",
+            "path": "data_717.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Visual_vs_programmatic_crawlers",
+            "path": "data_718.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#List_of_web_crawlers",
+            "path": "data_719.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Historical_web_crawlers",
+            "path": "data_720.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#In-house_web_crawlers",
+            "path": "data_721.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Commercial_web_crawlers",
+            "path": "data_722.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Open-source_crawlers",
+            "path": "data_723.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#See_also",
+            "path": "data_724.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#References",
+            "path": "data_725.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#Further_reading",
+            "path": "data_726.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://af.wikipedia.org/wiki/Webkruiper",
+            "path": "data_727.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D8%AD%D9%81_%D9%88%D9%8A%D8%A8",
+            "path": "data_728.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ary.wikipedia.org/wiki/%D8%B1%D8%AA%D9%8A%D9%84%D8%A9_(%D8%A8%D9%88%D8%AA)",
+            "path": "data_729.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://az.wikipedia.org/wiki/Axtar%C4%B1%C5%9F_botu",
+            "path": "data_730.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://bar.wikipedia.org/wiki/Webcrawler",
+            "path": "data_731.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ca.wikipedia.org/wiki/Aranya_web",
+            "path": "data_732.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ckb.wikipedia.org/wiki/%D9%88%DB%8E%D8%A8_%DA%A9%D8%B1%D8%A7%D9%88%D9%84%DB%95%D8%B1",
+            "path": "data_733.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://cs.wikipedia.org/wiki/Web_crawler",
+            "path": "data_734.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://cy.wikipedia.org/wiki/Ymgripiwr_gwe",
+            "path": "data_735.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://de.wikipedia.org/wiki/Webcrawler",
+            "path": "data_736.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://el.wikipedia.org/wiki/%CE%91%CE%BD%CE%B9%CF%87%CE%BD%CE%B5%CF%85%CF%84%CE%AE%CF%82_%CE%B9%CF%83%CF%84%CE%BF%CF%8D",
+            "path": "data_737.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://es.wikipedia.org/wiki/Ara%C3%B1a_web",
+            "path": "data_738.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://et.wikipedia.org/wiki/Veebi%C3%A4mblik",
+            "path": "data_739.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://eu.wikipedia.org/wiki/Web_crawler",
+            "path": "data_740.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%B2%D9%86%D8%AF%D9%87_%D9%88%D8%A8",
+            "path": "data_741.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://fi.wikipedia.org/wiki/Hakurobotti",
+            "path": "data_742.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://fr.wikipedia.org/wiki/Robot_d%27indexation",
+            "path": "data_743.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://he.wikipedia.org/wiki/%D7%96%D7%97%D7%9C%D7%9F_%D7%A8%D7%A9%D7%AA",
+            "path": "data_744.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://hr.wikipedia.org/wiki/Web_pauk",
+            "path": "data_745.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://hu.wikipedia.org/wiki/Keres%C5%91robot",
+            "path": "data_746.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://hy.wikipedia.org/wiki/%D5%88%D6%80%D5%B8%D5%B6%D5%B8%D5%B2%D5%A1%D5%AF%D5%A1%D5%B6_%D5%BC%D5%B8%D5%A2%D5%B8%D5%BF",
+            "path": "data_747.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ia.wikipedia.org/wiki/Rastreator_de_rete",
+            "path": "data_748.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://id.wikipedia.org/wiki/Perangkak_web",
+            "path": "data_749.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://io.wikipedia.org/wiki/Webala_roboto",
+            "path": "data_750.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://it.wikipedia.org/wiki/Crawler",
+            "path": "data_751.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A9",
+            "path": "data_752.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ko.wikipedia.org/wiki/%EC%9B%B9_%ED%81%AC%EB%A1%A4%EB%9F%AC",
+            "path": "data_753.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://lt.wikipedia.org/wiki/Interneto_robotas",
+            "path": "data_754.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://lv.wikipedia.org/wiki/T%C4%ABmek%C4%BCa_r%C4%81pu%C4%BCprogramma",
+            "path": "data_755.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://mhr.wikipedia.org/wiki/%D0%9A%D1%8B%D1%87%D0%B0%D0%BB%D1%88%D0%B5_%D1%80%D0%BE%D0%B1%D0%BE%D1%82",
+            "path": "data_756.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ms.wikipedia.org/wiki/Perangkak_web",
+            "path": "data_757.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://nds-nl.wikipedia.org/wiki/Webkroeper",
+            "path": "data_758.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://nl.wikipedia.org/wiki/Spider",
+            "path": "data_759.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://nn.wikipedia.org/wiki/S%C3%B8kerobot",
+            "path": "data_760.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://no.wikipedia.org/wiki/S%C3%B8kerobot",
+            "path": "data_761.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://pl.wikipedia.org/wiki/Robot_internetowy",
+            "path": "data_762.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://pt.wikipedia.org/wiki/Rastreador_web",
+            "path": "data_763.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://qu.wikipedia.org/wiki/Web_aysakuq",
+            "path": "data_764.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ro.wikipedia.org/wiki/Robot_de_c%C4%83utare",
+            "path": "data_765.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://simple.wikipedia.org/wiki/Web_crawler",
+            "path": "data_766.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://sr.wikipedia.org/wiki/Veb-popisiva%C4%8D",
+            "path": "data_767.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://sv.wikipedia.org/wiki/Spindel_(internet)",
+            "path": "data_768.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%B2%E0%AF%88_%E0%AE%8A%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AE%BF",
+            "path": "data_769.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C",
+            "path": "data_770.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://tr.wikipedia.org/wiki/Arama_robotu",
+            "path": "data_771.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D1%88%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_%D1%80%D0%BE%D0%B1%D0%BE%D1%82",
+            "path": "data_772.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://zh-classical.wikipedia.org/wiki/%E7%88%AC%E7%B6%B2%E8%9F%B2%E6%A2%B0",
+            "path": "data_773.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%B7%AF%E7%88%AC%E8%9F%B2",
+            "path": "data_774.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q45842#sitelinks-wikipedia",
+            "path": "data_775.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Talk:Web_crawler",
+            "path": "data_776.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit",
+            "path": "data_777.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=history",
+            "path": "data_778.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:WhatLinksHere/Web_crawler",
+            "path": "data_779.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Web_crawler",
+            "path": "data_780.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard",
+            "path": "data_781.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&oldid=1345617985",
+            "path": "data_782.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=info",
+            "path": "data_783.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Web_crawler&id=1345617985&wpFormIdentifier=titleform",
+            "path": "data_784.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FWeb_crawler",
+            "path": "data_785.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Web_crawler&action=show-download-screen",
+            "path": "data_786.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&printable=yes",
+            "path": "data_787.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://www.wikidata.org/wiki/Special:EntityPage/Q45842",
+            "path": "data_788.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/WebCrawler",
+            "path": "data_789.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Spider_web",
+            "path": "data_790.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Spiderbot_(video_game)",
+            "path": "data_791.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Internet_bot",
+            "path": "data_792.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+            "path": "data_793.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-1",
+            "path": "data_794.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Website",
+            "path": "data_795.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Software",
+            "path": "data_796.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Robots.txt",
+            "path": "data_797.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Software_agent",
+            "path": "data_798.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Hyperlink",
+            "path": "data_799.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/HTML",
+            "path": "data_800.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_scraping",
+            "path": "data_801.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-spekta-2",
+            "path": "data_802.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-3",
+            "path": "data_803.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/FOAF_(software)",
+            "path": "data_804.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-4",
+            "path": "data_805.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=2",
+            "path": "data_806.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_server",
+            "path": "data_807.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Recursion",
+            "path": "data_808.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_archiving",
+            "path": "data_809.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-GoogleBooks-9237380-5",
+            "path": "data_810.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/HTTP",
+            "path": "data_811.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Thumbnail",
+            "path": "data_812.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Mathematical_combination",
+            "path": "data_813.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Bandwidth_(computing)",
+            "path": "data_814.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-edwards2001-6",
+            "path": "data_815.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-7",
+            "path": "data_816.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-8",
+            "path": "data_817.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=3",
+            "path": "data_818.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-9",
+            "path": "data_819.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Websites",
+            "path": "data_820.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-10",
+            "path": "data_821.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Steve_Lawrence_(computer_scientist)",
+            "path": "data_822.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search_engine_indexing",
+            "path": "data_823.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-11",
+            "path": "data_824.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_pages",
+            "path": "data_825.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Intrinsic_and_extrinsic_properties_(philosophy)",
+            "path": "data_826.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Top-level_domain",
+            "path": "data_827.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-12",
+            "path": "data_828.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Breadth-first_search",
+            "path": "data_829.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Backlink",
+            "path": "data_830.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/PageRank",
+            "path": "data_831.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-13",
+            "path": "data_832.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Marc_Najork",
+            "path": "data_833.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-14",
+            "path": "data_834.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Algorithm",
+            "path": "data_835.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-15",
+            "path": "data_836.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-16",
+            "path": "data_837.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-17",
+            "path": "data_838.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-baeza2005-18",
+            "path": "data_839.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-19",
+            "path": "data_840.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-20",
+            "path": "data_841.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Internet_media_type",
+            "path": "data_842.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Query_string",
+            "path": "data_843.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Spider_trap",
+            "path": "data_844.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/URL_rewriting",
+            "path": "data_845.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-21",
+            "path": "data_846.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-22",
+            "path": "data_847.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=6",
+            "path": "data_848.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/URL_normalization",
+            "path": "data_849.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-23",
+            "path": "data_850.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=7",
+            "path": "data_851.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-24",
+            "path": "data_852.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Filippo_Menczer",
+            "path": "data_853.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-26",
+            "path": "data_854.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-27",
+            "path": "data_855.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-pinkerton1994-28",
+            "path": "data_856.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-29",
+            "path": "data_857.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Focused_crawlers",
+            "path": "data_858.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/CiteSeer",
+            "path": "data_859.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Google_Scholar",
+            "path": "data_860.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_Academic_Search",
+            "path": "data_861.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/PDF",
+            "path": "data_862.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/PostScript",
+            "path": "data_863.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-30",
+            "path": "data_864.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Regular_expression",
+            "path": "data_865.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-31",
+            "path": "data_866.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Metadata",
+            "path": "data_867.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=10",
+            "path": "data_868.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Domain_ontology",
+            "path": "data_869.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-32",
+            "path": "data_870.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-33",
+            "path": "data_871.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Support-vector_machine",
+            "path": "data_872.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-34",
+            "path": "data_873.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Edward_G._Coffman,_Jr.",
+            "path": "data_874.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-coffman-35",
+            "path": "data_875.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-cho2003-36",
+            "path": "data_876.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-cho2003a-37",
+            "path": "data_877.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Panos_Ipeirotis",
+            "path": "data_878.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-38",
+            "path": "data_879.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=12",
+            "path": "data_880.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-39",
+            "path": "data_881.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Robots_Exclusion_Standard",
+            "path": "data_882.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-40",
+            "path": "data_883.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Ask.com",
+            "path": "data_884.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Bing_(search_engine)",
+            "path": "data_885.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Yahoo!_Search",
+            "path": "data_886.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-baeza2002-42",
+            "path": "data_887.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-43",
+            "path": "data_888.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-44",
+            "path": "data_889.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-45",
+            "path": "data_890.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
+            "path": "data_891.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-brin1998-46",
+            "path": "data_892.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=13",
+            "path": "data_893.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Distributed_web_crawling",
+            "path": "data_894.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Parallel_computing",
+            "path": "data_895.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=14",
+            "path": "data_896.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-shkapenyuk2002-47",
+            "path": "data_897.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Spamdexing",
+            "path": "data_898.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-48",
+            "path": "data_899.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=15",
+            "path": "data_900.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_search_engine",
+            "path": "data_901.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Unintended_consequences",
+            "path": "data_902.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_application_security",
+            "path": "data_903.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Data_breach",
+            "path": "data_904.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Google_hacking",
+            "path": "data_905.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Robots_exclusion_standard",
+            "path": "data_906.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/User_agent",
+            "path": "data_907.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Spambots",
+            "path": "data_908.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=17",
+            "path": "data_909.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-49",
+            "path": "data_910.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Deep_web",
+            "path": "data_911.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Screen_scraping",
+            "path": "data_912.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-51",
+            "path": "data_913.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/AJAX",
+            "path": "data_914.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Google_search_engine",
+            "path": "data_915.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=18",
+            "path": "data_916.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-53",
+            "path": "data_917.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Citation_needed",
+            "path": "data_918.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=19",
+            "path": "data_919.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=20",
+            "path": "data_920.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/World_Wide_Web_Worm",
+            "path": "data_921.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Grep",
+            "path": "data_922.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Yahoo!",
+            "path": "data_923.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Bingbot",
+            "path": "data_924.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-54",
+            "path": "data_925.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Baidu",
+            "path": "data_926.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Libwww",
+            "path": "data_927.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/WebFountain",
+            "path": "data_928.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_note-Norton-2007-01-25-55",
+            "path": "data_929.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=22",
+            "path": "data_930.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Diffbot",
+            "path": "data_931.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/SortSite",
+            "path": "data_932.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+            "path": "data_933.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Macintosh_operating_systems",
+            "path": "data_934.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Swiftype",
+            "path": "data_935.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Software_as_a_service",
+            "path": "data_936.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=23",
+            "path": "data_937.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Apache_License",
+            "path": "data_938.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Apache_Hadoop",
+            "path": "data_939.txt",
+            "criticality": 2
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Apache_Solr",
+            "path": "data_940.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Elasticsearch",
+            "path": "data_941.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Internet_Archive",
+            "path": "data_942.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Ht-//dig",
+            "path": "data_943.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/HTTrack",
+            "path": "data_944.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/C_(programming_language)",
+            "path": "data_945.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Azure_Cognitive_Search",
+            "path": "data_946.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Open_Search_Server",
+            "path": "data_947.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/BSD_License",
+            "path": "data_948.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Seeks",
+            "path": "data_949.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/TkWWW_Robot",
+            "path": "data_950.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/TkWWW",
+            "path": "data_951.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Command_line_interface",
+            "path": "data_952.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+            "path": "data_953.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=24",
+            "path": "data_954.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Automatic_indexing",
+            "path": "data_955.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Common_Crawl",
+            "path": "data_956.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Gnutella_crawler",
+            "path": "data_957.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Website_mirroring_software",
+            "path": "data_958.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search_Engine_Scraping",
+            "path": "data_959.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-1",
+            "path": "data_960.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://web.archive.org/web/20211206205907/https://webbrowsersintroduction.com/",
+            "path": "data_961.txt",
+            "criticality": 1
+        },
+        {
+            "url": "https://web.archive.org/web/20040903174942/http://archive.ncsa.uiuc.edu/SDG/IT94/Proceedings/Agents/spetka/spetka.html",
+            "path": "data_962.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/National_Center_for_Supercomputing_Applications",
+            "path": "data_963.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Doi_(identifier)",
+            "path": "data_964.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wayback_Machine",
+            "path": "data_965.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-GoogleBooks-9237380_5-0",
+            "path": "data_966.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://www.springer.com/gp/book/9783540233381",
+            "path": "data_967.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/ISBN_(identifier)",
+            "path": "data_968.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/978-3-54046332-0",
+            "path": "data_969.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://web.archive.org/web/20140625233510/http://www10.org/cdrom/papers/210/index.html",
+            "path": "data_970.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/978-1581133486",
+            "path": "data_971.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Template:Cite_book",
+            "path": "data_972.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:CS1_maint:_multiple_names:_authors_list",
+            "path": "data_973.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://www.konvesdigital.com/crawling-indexing-technical/",
+            "path": "data_974.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Template:Cite_web",
+            "path": "data_975.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:CS1_maint:_url-status",
+            "path": "data_976.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-9",
+            "path": "data_977.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-10",
+            "path": "data_978.txt",
+            "criticality": 3
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Bibcode_(identifier)",
+            "path": "data_979.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://ui.adsabs.harvard.edu/abs/1999Natur.400..107L",
+            "path": "data_980.txt",
+            "criticality": 0
+        },
+        {
+            "url": "https://web.archive.org/web/20080320035819/https://www2003.org/cdrom/papers/refereed/p007/p7-abiteboul.html",
+            "path": "data_981.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/1-58113-680-3",
+            "path": "data_982.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20090320030833/http://vigna.dsi.unimi.it/ftp/papers/UbiCrawler.pdf",
+            "path": "data_983.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20051001063017/http://vigna.dsi.unimi.it/ftp/papers/ParadoxicalPageRank.pdf",
+            "path": "data_984.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://doi.org/10.1007%2F978-3-540-30216-2_14",
+            "path": "data_985.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/978-3-540-23427-2",
+            "path": "data_986.txt",
+            "criticality": -1
+        },
+        {
+            "url": "http://chato.cl/papers/baeza05_crawling_country_better_breadth_first_web_page_ordering.pdf",
+            "path": "data_987.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-19",
+            "path": "data_988.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20090320030832/http://dollar.biz.uiowa.edu/~pant/Papers/crawling.pdf",
+            "path": "data_989.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/978-3-540-40676-1",
+            "path": "data_990.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20121221113630/http://informatics.indiana.edu/fil/Papers/AA98.ps",
+            "path": "data_991.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20040317210216/http://www.fxpal.com/people/vdberg/pubs/www8/www1999f.pdf",
+            "path": "data_992.txt",
+            "criticality": -1
+        },
+        {
+            "url": "http://www.fxpal.com/people/vdberg/pubs/www8/www1999f.pdf",
+            "path": "data_993.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-pinkerton1994_28-0",
+            "path": "data_994.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20010904075500/http://archive.ncsa.uiuc.edu/SDG/IT94/Proceedings/Searching/pinkerton/WebCrawler.html",
+            "path": "data_995.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/9781450317207",
+            "path": "data_996.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-31",
+            "path": "data_997.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:BookSources/9781450312288",
+            "path": "data_998.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-32",
+            "path": "data_999.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://doi.org/10.1007%2F978-3-642-02457-3_74",
+            "path": "data_1000.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20071107021800/http://www.robotstxt.org/wc/exclusion.html",
+            "path": "data_1001.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20050422045839/http://www.robotstxt.org/wc/guidelines.html",
+            "path": "data_1002.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-baeza2002_42-0",
+            "path": "data_1003.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-44",
+            "path": "data_1004.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-shkapenyuk2002_47-0",
+            "path": "data_1005.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://web.archive.org/web/20051001063011/http://cis.poly.edu/tr/tr-cis-2001-03.pdf",
+            "path": "data_1006.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_crawler#cite_ref-Canada-2017-04-11_56-0",
+            "path": "data_1007.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Web_crawler&action=edit&section=26",
+            "path": "data_1008.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/John_Wiley_%26_Sons",
+            "path": "data_1009.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/OWASP",
+            "path": "data_1010.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://www.slideshare.net/denshe/intelligent-crawling-shestakovwiiat13",
+            "path": "data_1011.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Template_talk:Internet_search",
+            "path": "data_1012.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Special:EditPage/Template:Internet_search",
+            "path": "data_1013.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Natural_language_search_engine",
+            "path": "data_1014.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search_engine_marketing",
+            "path": "data_1015.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Selection-based_search",
+            "path": "data_1016.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Web_query",
+            "path": "data_1017.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Search/Retrieve_Web_Service",
+            "path": "data_1018.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/PowerMapper",
+            "path": "data_1019.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Help:Authority_control",
+            "path": "data_1020.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Search_engine_software",
+            "path": "data_1021.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Articles_with_permanently_dead_external_links",
+            "path": "data_1022.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Category:Use_dmy_dates_from_September_2020",
+            "path": "data_1023.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License",
+            "path": "data_1024.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Main_Page#bodyContent",
+            "path": "data_1025.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Main+Page",
+            "path": "data_1026.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/File:Fabritius-vink.jpg",
+            "path": "data_1027.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)",
+            "path": "data_1028.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Salvation#Redemption",
+            "path": "data_1029.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Featured_articles_(linked_from_TFAfooter)",
+            "path": "data_1030.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Gwen_Wakeling",
+            "path": "data_1031.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Mette_Frederiksen",
+            "path": "data_1032.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/File:20230924_Pit_1_of_Terracotta_Army_03.jpg",
+            "path": "data_1033.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://en.wikipedia.org/wiki/Wikipedia:Picture_of_the_day/Archive",
+            "path": "data_1034.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://ga.wikipedia.org/wiki/",
+            "path": "data_1035.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://ckb.wikipedia.org/wiki/%D8%AF%DB%95%D8%B3%D8%AA%D9%BE%DB%8E%DA%A9",
+            "path": "data_1036.txt",
+            "criticality": -1
+        },
+        {
+            "url": "https://lbe.wikipedia.org/wiki/%D0%90%D0%B3%D1%8C%D0%B0%D0%BC%D0%BC%D1%83%D1%80_%D0%BB%D0%B0%D0%B6%D0%B8%D0%BD",
+            "path": "data_1037.txt",
+            "criticality": -1
+        }
+    ]
+}
