@@ -4,6 +4,7 @@ from pydantic import BaseModel
 from typing import Optional, List
 from datetime import datetime
 import json
+import postgres_db
 
 app = FastAPI()
 
@@ -23,9 +24,12 @@ def read_root():
     return read_data()
 
 def read_data():
-    with open('metadata/data.json','r') as f:
-        content=json.load(f)
-    return content
+    conn = postgres_db.create_connection('','','')
+    if conn:
+        data = postgres_db.query_data(conn)
+        conn.close()
+        return {"data": data}
+    return {"data": []}
 
 
 

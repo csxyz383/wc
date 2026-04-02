@@ -13,6 +13,17 @@ import helper_fn
 import web_shell
 import json
 import threading
+import postgres_db
+
+
+connection=None
+
+def init_db():
+    global connection
+    connection=postgres_db.create_connection('','','')
+    if connection is None:
+        print('unable to connect to db')
+        exit(0)
 
 
 SUSPICIOUS_KEYWORDS = [
@@ -78,7 +89,8 @@ def scan_file_for_webshell(filepath,url):
         if web_shell.scan_url_for_webshells(url):
             #logging.info(f"[!] Suspicious URL '{url}' found in {filepath}")
             store_in_high_criticality_file(content)
-            update_metadata(url,filepath,3)
+            #update_metadata(url,filepath,3)
+            postgres_db.update_criticality(connection, Path(filepath).name, 3)
             return
 
 
@@ -91,7 +103,8 @@ def scan_file_for_webshell(filepath,url):
         if web_shell.scan_file_for_webshell_content(content)==1:
             #logging.info(f"[!] Suspicious content '{content}' found in {filepath}")
             store_in_medium_criticality_file(content)
-            update_metadata(url,filepath,2)
+            #update_metadata(url,filepath,2)
+            postgres_db.update_criticality(connection, Path(filepath).name, 2)
             return
         
         #criticality : low
@@ -104,13 +117,16 @@ def scan_file_for_webshell(filepath,url):
         if web_shell.scan_file_for_webshell_content(content)==2:
             #logging.info(f"[!] Suspicious content '{content}' found in {filepath}")
             store_in_low_criticality_file(content)
-            update_metadata(url,filepath,1)
+            #update_metadata(url,filepath,1)
+            postgres_db.update_criticality(connection, Path(filepath).name, 1)
             return
 
         #Normal webdata : No criticality
         #logging.info("storing file at normal path")
         store_in_normal_path(content)
-        update_metadata(url,filepath,0)
+        #update_metadata(url,filepath,0)
+        postgres_db.update_criticality(connection, Path(filepath).name, 0)
+
             
     except Exception as e:
         logging.info(f"Error reading {filepath}: {e}")
@@ -197,6 +213,8 @@ def get_url_from_metadata(file_path):
     return None
 
 if __name__ == "__main__":
+
+    init_db()
 
     threading.Thread(target=scan_webshell_folder).start()
     threading.Thread(target=file_observer).start()

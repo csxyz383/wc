@@ -9,11 +9,23 @@ import logging
 import time
 import web_shell
 import bloom_filter_check
+import postgres_db
 
 
 
 lock1=threading.Lock()
 lock2=threading.Lock()
+
+connection=None
+
+def init_db():
+    connection=postgres_db.create_connection('','','')
+    if connection is None:
+        print('unable to connect to db')
+        exit(0)
+    postgres_db.create_table(connection)
+
+
 
 q=queue.Queue()
 visited = bloom_filter_check.BloomFilter(100, 0.01)
@@ -82,7 +94,8 @@ def store_normal_web_data_in_file(data,url):
     #url_e=url.encode('utf-8')
     with open(f"data/web_data/data_{i_normal}.txt", "w") as f:
         f.write(data)
-    update_metadata(url,f'data_{i_normal}.txt')
+    #update_metadata(url,f'data_{i_normal}.txt')
+    postgres_db.insert_data(connection, url, -1, f'data_{i_normal}.txt')
     i_normal+=1
 
 def update_metadata(url,path):
